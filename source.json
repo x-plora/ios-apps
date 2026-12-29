@@ -1,0 +1,82 @@
+{
+  "name": "InstantQR",
+  "identifier": "dev.xplora.instantqr",
+  "website": "https://github.com/x-plora/ios-apps",
+  "apps": [
+    {
+      "name": "Пятёрочка + InstantQR",
+      "bundleIdentifier": "ru.5ka.browser.app.kqr",
+      "developerName": "x-plora",
+      "localizedDescription": "Неофициальная сборка с быстрым показом QR-кода карты. Требуется подпись.",
+      "iconURL": "https://raw.githubusercontent.com/x-plora/ios-apps/main/assets/Pyaterochka-lcsign.png",
+      "versions": [
+        {
+          "version": "4.6.0.1",
+          "buildVersion": "263521128",
+          "date": "2026-12-29T21:49:18Z",
+          "downloadURL": "https://github.com/x-plora/ios-apps/releases/download/r1/Pyaterochka-lcsign.ipa",
+          "size": 102496333,
+          "minOSVersion": "16.2",
+          "localizedDescription": "Встроенный InstantQR для быстрого доступа к карте."
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "application-identifier",
+          "com.apple.developer.team-identifier",
+          "get-task-allow",
+          "keychain-access-groups"
+        ],
+        "privacy": {
+          "NSCameraUsageDescription": "Так вы сможете загружать фото и видео проверок магазина и оформлять обращения в поддержку",
+          "NSFaceIDUsageDescription": "Позволяет разблокировать приложение через Face ID",
+          "NSLocationWhenInUseUsageDescription": "Чтобы узнать, доступна ли доставка по вашему адресу, необходимо включить геопозицию",
+          "NSMicrophoneUsageDescription": "Требуется для применения голосовых функций.",
+          "NSMotionUsageDescription": "Для корректного определения местоположения приложению “Пятёрочка: доставка продуктов” требуется доступ к данным о движении.",
+          "NSPhotoLibraryUsageDescription": "Это позволит выбрать и добавить изображение в чат поддержки",
+          "NSSpeechRecognitionUsageDescription": "Требуется для голосового поиска.",
+          "NSUserTrackingUsageDescription": "Разрешить приложению \"Пятёрочка\" отслеживать Ваши действия в приложениях и на веб-сайтах других компаний?\n        Используется для минимизации сбоев приложения и улучшения производительности."
+        }
+      }
+    },
+    {
+      "name": "Перекрёсток + InstantQR",
+      "bundleIdentifier": "com.x5retailgroup.perekrestok-new.kqr",
+      "developerName": "x-plora",
+      "localizedDescription": "Неофициальная сборка с быстрым показом QR-кода карты. Требуется подпись.",
+      "iconURL": "https://raw.githubusercontent.com/x-plora/ios-apps/main/assets/Perekrestok-lcsign.png",
+      "versions": [
+        {
+          "version": "4.5.1.1",
+          "buildVersion": "263501231",
+          "date": "2026-12-29T21:49:18Z",
+          "downloadURL": "https://github.com/x-plora/ios-apps/releases/download/r1/Perekrestok-lcsign.ipa",
+          "size": 124362566,
+          "minOSVersion": "16.0",
+          "localizedDescription": "Встроенный InstantQR для быстрого доступа к карте."
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "application-identifier",
+          "com.apple.developer.team-identifier",
+          "get-task-allow",
+          "keychain-access-groups"
+        ],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "Данные Bluetooth собираются и отправляются на сервер для безопасного проведения оплаты",
+          "NSBluetoothPeripheralUsageDescription": "Данные Bluetooth собираются и отправляются на сервер для безопасного проведения оплаты",
+          "NSCameraUsageDescription": "Разрешите доступ к камере, чтобы иметь возможность сканировать штрихкод",
+          "NSFaceIDUsageDescription": "Так вы подтвердите, что именно вы выполняете вход",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "Чтобы определить адрес доставки и ближайшие к вам магазины",
+          "NSLocationWhenInUseUsageDescription": "Чтобы определить адрес доставки и ближайшие к вам магазины",
+          "NSMicrophoneUsageDescription": "Разрешите доступ к камере, чтобы иметь возможность сканировать штрихкод и прикреплять фото к отзывам",
+          "NSMotionUsageDescription": "Разрешите доступ к этой информации, чтобы получать персональные скидки и рекомендации",
+          "NSPhotoLibraryUsageDescription": "Разрешите доступ к библиотеке фото, чтобы выбрать фото для отправки",
+          "NSUserTrackingUsageDescription": "Разрешите доступ к этой информации, чтобы получать персональные скидки и рекомендации"
+        }
+      }
+    }
+  ],
+  "news": []
+}
