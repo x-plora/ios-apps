@@ -11,6 +11,15 @@
       "iconURL": "https://raw.githubusercontent.com/x-plora/ios-apps/main/assets/Pyaterochka-lcsign.png",
       "versions": [
         {
+          "version": "4.6.0.2",
+          "buildVersion": "263521128",
+          "date": "2026-12-29T22:00:07Z",
+          "downloadURL": "https://github.com/x-plora/ios-apps/releases/download/r2/Pyaterochka-lcsign.ipa",
+          "size": 102496335,
+          "minOSVersion": "16.2",
+          "localizedDescription": "Встроенный InstantQR для быстрого доступа к карте."
+        },
+        {
           "version": "4.6.0.1",
           "buildVersion": "263521128",
           "date": "2026-12-29T21:49:18Z",
@@ -46,6 +55,15 @@
       "localizedDescription": "Неофициальная сборка с быстрым показом QR-кода карты. Требуется подпись.",
       "iconURL": "https://raw.githubusercontent.com/x-plora/ios-apps/main/assets/Perekrestok-lcsign.png",
       "versions": [
+        {
+          "version": "4.5.1.2",
+          "buildVersion": "263501231",
+          "date": "2026-12-29T22:00:07Z",
+          "downloadURL": "https://github.com/x-plora/ios-apps/releases/download/r2/Perekrestok-lcsign.ipa",
+          "size": 124362568,
+          "minOSVersion": "16.0",
+          "localizedDescription": "Встроенный InstantQR для быстрого доступа к карте."
+        },
         {
           "version": "4.5.1.1",
           "buildVersion": "263501231",
